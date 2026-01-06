@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conociéndote 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      background: white;
+      margin: auto;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      text-align: center;
+      color: #d6336c;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 60px;
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #d6336c;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #c2255c;
+    }
+
+    .mensaje {
+      text-align: center;
+      margin-top: 15px;
+      color: green;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Conociéndote 💕</h1>
+
+    <form id="formulario">
+      <label>Tu nombre</label>
+      <input name="nombre" required>
+
+      <!-- PREGUNTAS -->
+      <label>1. ¿Cuál es tu color favorito y por qué?</label>
+      <textarea name="p1"></textarea>
+
+      <label>2. ¿Qué olor te hace sentir tranquila o feliz?</label>
+      <textarea name="p2"></textarea>
+
+      <label>3. ¿Qué música te gusta cuando estás sola?</label>
+      <textarea name="p3"></textarea>
+
+      <label>4. ¿Prefieres salir o quedarte en casa?</label>
+      <textarea name="p4"></textarea>
+
+      <label>5. ¿Qué comida te hace sentir como en casa?</label>
+      <textarea name="p5"></textarea>
+
+      <label>6. ¿Película que nunca te cansas de ver?</label>
+      <textarea name="p6"></textarea>
+
+      <label>7. ¿Serie favorita?</label>
+      <textarea name="p7"></textarea>
+
+      <label>8. ¿Mañanas tranquilas o noches largas?</label>
+      <textarea name="p8"></textarea>
+
+      <label>9. ¿Qué tipo de regalo te hace sentir más querida?</label>
+      <textarea name="p9"></textarea>
+
+      <label>10. ¿Útil o sentimental?</label>
+      <textarea name="p10"></textarea>
+
+      <label>11. ¿Algo que siempre quisiste pero no compraste?</label>
+      <textarea name="p11"></textarea>
+
+      <label>12. ¿Sorpresas pequeñas o grandes?</label>
+      <textarea name="p12"></textarea>
+
+      <label>13. ¿Flores, cartas o experiencias?</label>
+      <textarea name="p13"></textarea>
+
+      <label>14. ¿Qué detalle te haría sonreír?</label>
+      <textarea name="p14"></textarea>
+
+      <label>15. ¿Qué te ayuda cuando estás triste?</label>
+      <textarea name="p15"></textarea>
+
+      <label>16. ¿Cómo te gusta que te apoyen?</label>
+      <textarea name="p16"></textarea>
+
+      <label>17. ¿Hablar o guardar sentimientos?</label>
+      <textarea name="p17"></textarea>
+
+      <label>18. ¿Qué te da seguridad en una relación?</label>
+      <textarea name="p18"></textarea>
+
+      <label>19. ¿Qué pequeño detalle demuestra amor?</label>
+      <textarea name="p19"></textarea>
+
+      <label>20. ¿Qué debería entender mejor de ti?</label>
+      <textarea name="p20"></textarea>
+
+      <label>21. ¿Qué te gusta más de nuestra relación?</label>
+      <textarea name="p21"></textarea>
+
+      <label>22. ¿Momento favorito juntos?</label>
+      <textarea name="p22"></textarea>
+
+      <label>23. ¿Qué te hace sentir amada por mí?</label>
+      <textarea name="p23"></textarea>
+
+      <label>24. ¿Qué te gustaría hacer más seguido juntos?</label>
+      <textarea name="p24"></textarea>
+
+      <label>25. ¿Qué canción representa nuestra relación?</label>
+      <textarea name="p25"></textarea>
+
+      <label>26. ¿Qué te hace sentir orgullosa de nosotros?</label>
+      <textarea name="p26"></textarea>
+
+      <label>27. ¿Un sueño personal?</label>
+      <textarea name="p27"></textarea>
+
+      <label>28. ¿Un día perfecto conmigo?</label>
+      <textarea name="p28"></textarea>
+
+      <label>29. ¿Qué no debería cambiar entre nosotros?</label>
+      <textarea name="p29"></textarea>
+
+      <label>30. ¿Algo que quieras decirme?</label>
+      <textarea name="p30"></textarea>
+
+      <button type="submit">Guardar respuestas 💾</button>
+    </form>
+
+    <div class="mensaje" id="mensaje"></div>
+  </div>
+
+<script>
+  const form = document.getElementById("formulario");
+  const mensaje = document.getElementById("mensaje");
+
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+
+    fetch("https://script.google.com/macros/s/AKfycbzNloLNsFw9VW2PqmhcXIWq2ae3BMA1GyihSCa8nPfhbi3kAH7ZUyXRzKWU6p0ByYX4Rw/exec", {
+      method: "POST",
+      body: new FormData(form)
+    })
+    .then(() => {
+      mensaje.textContent = "Respuestas guardadas con amor 💖";
+      form.reset();
+    })
+    .catch(() => {
+      mensaje.textContent = "Hubo un error 😢";
+    });
+  });
+</script>
+
+</body>
+</html>
